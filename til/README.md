@@ -7,6 +7,7 @@
 - [AI Agents](ai-agents/)
 - [Shell](shell/)
 - [macOS](macos/)
+- [iOS](ios/)
 - [Engineering Practices](practices/)
 - [Database](database/)
 - [DevOps](devops/)

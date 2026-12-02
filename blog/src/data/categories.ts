@@ -36,6 +36,11 @@ export const CATEGORIES: Record<string, CategoryMeta> = {
     blurb: "macOS-specific traps: iCloud Drive, Keychain, AppleScript, bsdtar.",
     blurbZh: "macOS 專屬的坑：iCloud Drive、Keychain、AppleScript、bsdtar。",
   },
+  ios: {
+    label: "iOS",
+    blurb: "iOS and Xcode traps: StoreKit testing, simulators, SwiftUI.",
+    blurbZh: "iOS 與 Xcode 的坑：StoreKit 測試、模擬器、SwiftUI。",
+  },
   practices: {
     label: "Engineering Practices",
     blurb:
