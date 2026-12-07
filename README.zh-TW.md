@@ -9,11 +9,11 @@
 # 最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- [Blender EEVEE decal plane 4 mm above water z-fights and vanishes mid-shot](https://ggwhite.github.io/ggwhite/posts/blender-eevee-decal-plane-z-fighting/)
+- [ffmpeg loudnorm linear=true silently falls back to dynamic mode](https://ggwhite.github.io/ggwhite/posts/ffmpeg-loudnorm-linear-falls-back-to-dynamic/)
 - [Tunnelblick 自動附加 TOTP 用 password-append，不要改寫鑰匙圈](https://ggwhite.github.io/ggwhite/posts/tunnelblick-%E8%87%AA%E5%8B%95%E9%99%84%E5%8A%A0-totp-%E7%94%A8-password-append-%E4%B8%8D%E8%A6%81%E6%94%B9%E5%AF%AB%E9%91%B0%E5%8C%99%E5%9C%88/)
 - [SKTestSession 在剛清空的模擬器第一次跑會連到 Sandbox](https://ggwhite.github.io/ggwhite/posts/sktestsession-fresh-simulator-binds-sandbox/)
 - [herdr pane run 長指令在 canonical mode 被拒](https://ggwhite.github.io/ggwhite/posts/herdr-pane-run-1024-byte-canonical-limit/)
-- [macOS CLI 迴圈中 frontmostApplication 不會更新](https://ggwhite.github.io/ggwhite/posts/macos-cli-%E8%BF%B4%E5%9C%88%E4%B8%AD-frontmostapplication-%E4%B8%8D%E6%9C%83%E6%9B%B4%E6%96%B0/)
-- [postToPid 送鍵會被注音輸入法吃掉，背景點擊送不到 Chromium](https://ggwhite.github.io/ggwhite/posts/posttopid-%E9%80%81%E9%8D%B5%E6%9C%83%E8%A2%AB%E6%B3%A8%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95%E5%90%83%E6%8E%89-%E8%83%8C%E6%99%AF%E9%BB%9E%E6%93%8A%E9%80%81%E4%B8%8D%E5%88%B0-chromium/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [全部文章](https://ggwhite.github.io/ggwhite/)
