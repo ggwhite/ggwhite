@@ -51,11 +51,11 @@
 ### 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [用 libfaketime 讓 Docker 容器跑假時間，不用等到跨日就能測](https://ggwhite.github.io/ggwhite/posts/libfaketime-docker-fake-clock-skynet/)
 - [Blender EEVEE decal plane 4 mm above water z-fights and vanishes mid-shot](https://ggwhite.github.io/ggwhite/posts/blender-eevee-decal-plane-z-fighting/)
 - [ffmpeg loudnorm linear=true silently falls back to dynamic mode](https://ggwhite.github.io/ggwhite/posts/ffmpeg-loudnorm-linear-falls-back-to-dynamic/)
 - [Tunnelblick 自動附加 TOTP 用 password-append，不要改寫鑰匙圈](https://ggwhite.github.io/ggwhite/posts/tunnelblick-%E8%87%AA%E5%8B%95%E9%99%84%E5%8A%A0-totp-%E7%94%A8-password-append-%E4%B8%8D%E8%A6%81%E6%94%B9%E5%AF%AB%E9%91%B0%E5%8C%99%E5%9C%88/)
 - [SKTestSession 在剛清空的模擬器第一次跑會連到 Sandbox](https://ggwhite.github.io/ggwhite/posts/sktestsession-fresh-simulator-binds-sandbox/)
-- [herdr pane run 長指令在 canonical mode 被拒](https://ggwhite.github.io/ggwhite/posts/herdr-pane-run-1024-byte-canonical-limit/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts](https://ggwhite.github.io/ggwhite/)
